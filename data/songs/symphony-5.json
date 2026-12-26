@@ -6,6 +6,7 @@
   "difficulty": 3,
   "kind": "song",
   "bpm": 108,
+  "meter": "2/4",
   "tracks": [
     {
       "hand": "R",

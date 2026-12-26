@@ -5,6 +5,7 @@
   "difficulty": 4,
   "kind": "exercise",
   "bpm": 96,
+  "meter": "3/4",
   "tracks": [
     {
       "hand": "R",

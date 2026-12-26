@@ -6,6 +6,8 @@
   "difficulty": 5,
   "kind": "song",
   "bpm": 120,
+  "meter": "2/4",
+  "pickup": 1,
   "tracks": [
     {
       "hand": "R",
